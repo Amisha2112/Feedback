@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background: rgb(39, 35, 35);
+}
+.card{
+    width: 400px;
+    height:400px;
+    padding:30px;
+    background: black;
+    border-radius: 20px;
+
+}
+.star{
+    border-radius: 50%;
+    background:#262f38 ;
+    height: 40px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:#fc7614;
+    margin-bottom: 20px;
+
+}
+h1{
+    color: white;
+    margin-bottom: 15px;
+}
+p{
+    color:#959eac;
+    line-height: 1.6;
+    font-size: 14px;
+}
+.ratings{
+    display:flex;
+   margin: 25px 0;
+    justify-content: space-between;
+}
+.ratings button{
+    width: 45px;
+    height: 45px;
+    color:#959eac;
+    background: #262f38;
+    border-radius: 50%;
+    cursor: pointer;
+    font-weight: bold;
+    border: none;
+}
+.ratings button:hover{
+    background: #fc7614;
+    color: white;
+}
+.submit-btn{
+    width: 100%;
+    padding: 12px;
+    color: black;
+    background: #fc7614;
+    border-radius: 30px;
+    border: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+
+}
+.submit-btn:hover{
+    background: white;
+}
